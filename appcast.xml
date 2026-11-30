@@ -3,12 +3,16 @@
     <channel>
         <title>Audio Plugin Manager</title>
         <item>
-            <title>1.0.0</title>
-            <pubDate>Mon, 30 Nov 2026 13:28:42 -0500</pubDate>
-            <sparkle:version>1.0.0</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>1.0.1</title>
+            <pubDate>Mon, 30 Nov 2026 13:45:44 -0500</pubDate>
+            <sparkle:version>1.0.1</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/filmjeff/audio-plugin-manager/releases/download/v1.0.0/AudioPluginManager-1.0.0.zip" length="2980435" type="application/octet-stream" sparkle:edSignature="beoYMuCmSnQ9dXiuC7XzddmfXqOUXJS3KBgC2G9aeQbnh3rfJxBthyOJYfuytnVIhRzFgJHTULDei1stiyZKDA=="/>
+            <description sparkle:format="markdown"><![CDATA[- Password-free changes now use a background service that macOS manages. Allow it once in System Settings › General › Login Items & Extensions; it replaces the helper from 1.0.0.
+- The app offers this the first time a change needs your password.
+- If you used the 1.0.0 helper, Settings › General has a button to remove it.
+]]></description>
+            <enclosure url="https://github.com/filmjeff/audio-plugin-manager/releases/download/v1.0.1/AudioPluginManager-1.0.1.zip" length="3077867" type="application/octet-stream" sparkle:edSignature="jm1Xht/3H9JG5C/fPXG9nPfvBQxetFlv0Er0yY08Bo4xGBUqGZD7ae9iij6S1xgH/Cf/JSH270ryAqNI9VNoBQ=="/>
         </item>
     </channel>
 </rss>
