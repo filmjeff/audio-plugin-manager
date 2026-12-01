@@ -3,16 +3,15 @@
     <channel>
         <title>Audio Plugin Manager</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Mon, 30 Nov 2026 13:45:44 -0500</pubDate>
-            <sparkle:version>1.0.1</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.2</title>
+            <pubDate>Tue, 01 Dec 2026 00:30:17 -0500</pubDate>
+            <sparkle:version>1.0.2</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Password-free changes now use a background service that macOS manages. Allow it once in System Settings › General › Login Items & Extensions; it replaces the helper from 1.0.0.
-- The app offers this the first time a change needs your password.
-- If you used the 1.0.0 helper, Settings › General has a button to remove it.
+            <description sparkle:format="markdown"><![CDATA[- The download is now a disk image: open it and drag the app onto Applications.
+- Added a Buy Me a Coffee button in the sidebar, Settings › General and the Help menu. Right-click the sidebar one to hide it.
 ]]></description>
-            <enclosure url="https://github.com/filmjeff/audio-plugin-manager/releases/download/v1.0.1/AudioPluginManager-1.0.1.zip" length="3077867" type="application/octet-stream" sparkle:edSignature="jm1Xht/3H9JG5C/fPXG9nPfvBQxetFlv0Er0yY08Bo4xGBUqGZD7ae9iij6S1xgH/Cf/JSH270ryAqNI9VNoBQ=="/>
+            <enclosure url="https://github.com/filmjeff/audio-plugin-manager/releases/download/v1.0.2/AudioPluginManager-1.0.2.dmg" length="4064844" type="application/octet-stream" sparkle:edSignature="8Sg4xUHpW2RgnjT2vDWwafhjJKTcpv5sza0YDnSCDGqQ69fZ+4mwQ9JkEzopBYDsJ2KFPujz2UchOKeGqknbBA=="/>
         </item>
     </channel>
 </rss>
